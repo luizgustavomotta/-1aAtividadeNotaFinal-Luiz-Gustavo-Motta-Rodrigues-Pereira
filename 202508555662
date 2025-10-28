@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang=!pt-BR>
+  <head>
+    <meta charset="UTF8"
+    <title>Perfil Pessoal</title>
+      <style> 
+  body {
+  background: linear-gradient(135deg, #1e88e5, #42a5f5);
+  font-family: Verdana, sans-serif;
+  text-align: center
+  padding: 50px;
+  }
+  
+  
+  h1 {
+    color:#0d47a1;
+    font-size: 30px;
+    border-bottom: 3px solid #1565c0,
+    padding-bottom: 8px;
+    
+  }
+  
+  p {
+    font-size: 19px;
+    color: #333;
+    margin: 10px;
+    
+  }
+  
+  .caixa {
+    background-color: #ffffffcc;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0,.2);
+    padding: 30px;
+    width: 350px;
+    margin: auto;
+    display: inline-block;
+    text-align: center;
+    
+  }
+  
+  strong {
+    color: #1565c0;
+    
+  }
+  
+  </style>
+  </head>
+  
+  <body>
+    <div class="caixa">
+      <h1>Luiz Gustavo</h1>
+      <p><strong>Curso:</strong> Ciências da Computação</p>
+      <p><strong>Matrícula:</strong> 202508555662</p>
+      <p><strong>Objetivo Profissional:</strong> Contribuir para o avanço da tecnologia global e aprender o que for possível sobre programação</p>
+      </h1>
+    </div>
+  </body>
